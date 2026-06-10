@@ -1,9 +1,9 @@
 services:
-  aura-platform:
+  portfolio:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: aura_platform
+    container_name: aura_portfolio
     mem_limit: 512m
     network_mode: host
     env_file:
