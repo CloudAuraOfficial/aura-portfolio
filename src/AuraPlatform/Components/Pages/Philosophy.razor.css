@@ -1,90 +1,92 @@
-/* Philosophy page — scoped styles */
+/* Philosophy page — Dark theme */
 
 .philosophy-page {
-    max-width: 720px;
+    max-width: var(--content-narrow);
+    padding-top: var(--sp-10);
+}
+
+.page-header {
+    margin-bottom: var(--sp-10);
 }
 
 .page-title {
-    font-family: 'Outfit', sans-serif;
-    font-size: 1.8rem;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
     font-weight: 800;
-    color: var(--ink, #0c0e14);
-    margin-bottom: 8px;
+    color: var(--text);
+    margin-bottom: var(--sp-3);
     letter-spacing: -0.03em;
 }
 
 .page-intro {
-    font-size: 0.95rem;
-    color: var(--ink-muted, #6b7084);
+    font-size: 1rem;
+    color: var(--text-muted);
     line-height: 1.65;
-    margin-bottom: 36px;
-    padding-bottom: 28px;
-    border-bottom: 1px solid var(--border, #e1e4eb);
+    margin-bottom: 0;
 }
 
 .principle {
     display: flex;
     gap: 24px;
-    padding: 32px 0;
-    border-bottom: 1px solid var(--border-subtle, #eef0f4);
+    padding: var(--sp-8) 0;
+    border-bottom: 1px solid var(--border);
 }
 
 .principle:last-child { border-bottom: none; }
 
 .principle-num {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--font-mono);
     font-size: 0.68rem;
     font-weight: 700;
-    color: #c4b5fd;
+    color: var(--accent);
     min-width: 28px;
     padding-top: 6px;
     flex-shrink: 0;
+    opacity: 0.5;
 }
 
 .principle-body h2 {
-    font-family: 'Outfit', sans-serif;
-    font-size: 1.15rem;
+    font-size: 1.2rem;
     font-weight: 700;
-    color: var(--ink, #0c0e14);
-    margin-bottom: 12px;
-    letter-spacing: -0.01em;
+    color: var(--text);
+    margin-bottom: var(--sp-3);
+    letter-spacing: -0.02em;
 }
 
 .principle-body p {
-    font-size: 0.88rem;
-    color: var(--ink-secondary, #3b3f51);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
     line-height: 1.75;
-    margin-bottom: 14px;
+    margin-bottom: var(--sp-4);
 }
 
 .principle-body code {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--font-mono);
     font-size: 0.78rem;
-    background: var(--accent-light, #ede9fe);
-    padding: 2px 7px;
-    border-radius: 4px;
-    color: var(--accent-text, #5b21b6);
-    border: 1px solid #c4b5fd;
+    background: var(--accent-glow);
+    padding: 2px 8px;
+    border-radius: var(--radius-sm);
+    color: var(--accent);
+    border: 1px solid rgba(167, 139, 250, 0.15);
 }
 
 .principle-example {
-    font-size: 0.84rem;
-    color: var(--ink-muted, #6b7084);
+    font-size: 0.86rem;
+    color: var(--text-muted);
     line-height: 1.65;
-    background: var(--surface-raised, #f7f8fa);
-    border: 1px solid var(--border-subtle, #eef0f4);
-    border-left: 3px solid var(--accent, #6d28d9);
-    padding: 14px 18px;
-    border-radius: 8px;
+    background: var(--surface-glass);
+    border: 1px solid var(--border);
+    border-left: 2px solid var(--accent);
+    padding: var(--sp-4) var(--sp-5);
+    border-radius: var(--radius-md);
 }
 
 .principle-example strong {
-    color: var(--ink-secondary, #3b3f51);
+    color: var(--text-secondary);
     font-weight: 600;
 }
 
 .principle-example em {
-    color: var(--accent-text, #5b21b6);
+    color: var(--accent);
     font-style: normal;
     font-weight: 600;
 }
@@ -96,5 +98,4 @@
     }
 
     .principle-num { min-width: auto; }
-    .page-title { font-size: 1.4rem; }
 }

@@ -1,15 +1,23 @@
 @inherits LayoutComponentBase
 
-<div class="page">
-    <div class="sidebar">
-        <NavMenu />
-    </div>
+<div class="app-layout">
+    <NavMenu />
 
-    <main>
-        <article class="content px-4">
+    <main class="main-content">
+        <div class="container-main">
             @Body
-        </article>
+        </div>
     </main>
+
+    <footer class="site-footer">
+        <div class="container-main">
+            <div class="footer-inner">
+                <span class="footer-brand">CloudAura</span>
+                <span class="footer-sep">&middot;</span>
+                <span class="footer-text">7 production systems, live infrastructure</span>
+            </div>
+        </div>
+    </footer>
 </div>
 
 <div id="blazor-error-ui">
@@ -21,6 +29,7 @@
 <div id="components-reconnect-modal">
     <div class="reconnect-overlay">
         <div class="reconnect-content">
+            <div class="reconnect-spinner"></div>
             <p>Reconnecting to server...</p>
         </div>
     </div>

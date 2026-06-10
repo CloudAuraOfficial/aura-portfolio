@@ -7,18 +7,24 @@
 <PageTitle>CloudAura Portfolio</PageTitle>
 
 <!-- Hero -->
-<div class="hero">
+<div class="hero reveal">
     <h1 class="hero-title">I build AI-native cloud systems.</h1>
-    <p class="hero-sub">@statuses.Count production services. Everything you see is live.</p>
+    <p class="hero-sub">@statuses.Count production services — real infrastructure, real traffic, real engineering decisions. Everything you see is live.</p>
     <div class="hero-tags">
-        <span class="hero-tag ai">@aiCount AI Systems</span>
-        <span class="hero-tag cloud">@cloudCount Cloud Platform</span>
-        <span class="hero-tag infra">@infraCount Infrastructure</span>
+        <span class="hero-tag ai">
+            <span class="animate-pulse-glow">●</span> @aiCount AI Systems
+        </span>
+        <span class="hero-tag cloud">
+            <span class="animate-pulse-glow">●</span> @cloudCount Cloud Platform
+        </span>
+        <span class="hero-tag infra">
+            <span class="animate-pulse-glow">●</span> @infraCount Infrastructure
+        </span>
     </div>
 </div>
 
 <!-- Summary bar -->
-<div class="summary-bar">
+<div class="summary-bar reveal">
     <div class="summary-item ok">
         <span class="summary-count">@healthyCount</span>
         <span class="summary-label">Healthy</span>
@@ -34,13 +40,13 @@
 </div>
 
 <!-- Services -->
-<h3 class="section-title">Systems</h3>
-<div class="row mt-3">
+<h3 class="section-title reveal">Systems</h3>
+<div class="row">
     @foreach (var status in statuses)
     {
-        <div class="col-md-4 mb-3">
+        <div class="reveal">
             <a href="projects/@status.Project.Id" class="text-decoration-none">
-                <div class="card service-card h-100">
+                <div class="service-card h-100">
                     <div class="card-body">
                         <div class="d-flex justify-content-between align-items-center mb-2">
                             <div class="d-flex align-items-center gap-2">
@@ -110,7 +116,7 @@
     private static string GetBadgeClass(HealthState health) => health switch
     {
         HealthState.Healthy => "bg-success",
-        HealthState.Degraded => "bg-warning text-dark",
+        HealthState.Degraded => "bg-warning",
         HealthState.Unhealthy => "bg-danger",
         _ => "bg-secondary"
     };
