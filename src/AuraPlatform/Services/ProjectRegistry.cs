@@ -66,7 +66,7 @@ public class ProjectRegistry
                     new() { Category = "Metrics", Technology = "Prometheus", Note = "FastAPI Instrumentator" }
                 ],
                 TargetUser = "Engineering teams and DevOps orgs with large documentation sets (runbooks, wikis, internal knowledge bases) who need instant, cited answers without sending data to external APIs.",
-                LiveUrl = "https://ragdocs.cloudaura.cloud",
+                LiveUrl = null, // live demo retired 2026-12-15; source stays on GitHub
                 GithubUrl = "https://github.com/CloudAuraOfficial/cloudaura-rag",
                 Highlight = "Hybrid BM25 + Vector retrieval with cross-encoder reranking",
                 Category = "AI",
@@ -125,7 +125,7 @@ public class ProjectRegistry
                     new() { Category = "Container", Technology = "Docker Compose", Note = "Multi-service" }
                 ],
                 TargetUser = "ML engineers, DevOps teams, and AI startups evaluating which small language model to deploy on-premises or at the edge, who need reproducible performance data without cloud dependencies.",
-                LiveUrl = "https://localllm.cloudaura.cloud",
+                LiveUrl = null, // live demo retired 2026-12-15; source stays on GitHub
                 GithubUrl = "https://github.com/CloudAuraOfficial/cloudaura-slm",
                 Highlight = "Multi-model benchmarking on local hardware via Ollama",
                 Category = "AI",
@@ -184,7 +184,7 @@ public class ProjectRegistry
                     new() { Category = "Container", Technology = "Docker Compose", Note = "5 services" }
                 ],
                 TargetUser = "Platform engineers and SREs managing AI/ML services in production who need a single pane of glass for both traditional infrastructure metrics and LLM-specific observability.",
-                LiveUrl = "https://observe.cloudaura.cloud",
+                LiveUrl = null, // live demo retired 2026-12-15; source stays on GitHub
                 GithubUrl = "https://github.com/CloudAuraOfficial/cloudaura-observe",
                 Highlight = "Prometheus + Grafana + Langfuse LLM tracing",
                 Category = "Infrastructure",
@@ -241,7 +241,7 @@ public class ProjectRegistry
                     new() { Category = "Hosting", Technology = "nginx:alpine", Note = "Static site" }
                 ],
                 TargetUser = "ML engineers and data scientists who need reliable structured output from LLMs and want a proven, reproducible fine-tuning pipeline they can adapt to their own extraction tasks.",
-                LiveUrl = "https://finetune.cloudaura.cloud",
+                LiveUrl = null, // live demo retired 2026-12-15; source stays on GitHub
                 GithubUrl = "https://github.com/CloudAuraOfficial/cloudaura-finetune",
                 Highlight = "LoRA/QLoRA + DPO alignment \u2014 87.5% JSON accuracy",
                 Category = "AI",
@@ -378,7 +378,7 @@ public class ProjectRegistry
                     new() { Category = "Dashboard", Technology = "Razor Pages", Note = "Server-rendered" }
                 ],
                 TargetUser = "Platform engineering teams and DevOps engineers at startups and mid-size companies who need a self-hosted deployment orchestration tool with proper RBAC and audit trails, without the complexity of Kubernetes.",
-                LiveUrl = "https://platform.cloudaura.cloud",
+                LiveUrl = null, // live demo retired 2026-12-15; source stays on GitHub
                 GithubUrl = "https://github.com/CloudAuraOfficial/aura-platform",
                 Highlight = "121 tests \u2022 RBAC \u2022 Topo-sort pipelines \u2022 AES-256 encryption",
                 Category = "Cloud",
